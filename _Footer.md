@@ -1,1 +1,1 @@
-If you found something unclear or need help you can contact me at [twitter](https://twitter.com/GeorgeHarpwood)
+Did you find something wrong or unclear? You can contact me at [twitter](https://twitter.com/GeorgeHarpwood)
