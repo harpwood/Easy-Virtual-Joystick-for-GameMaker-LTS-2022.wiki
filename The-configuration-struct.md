@@ -323,3 +323,5 @@ If no configuration struct is supplied, the virtual joystick object will be init
 vj_left = new virtual_joystick(,,{mode : virtual_joystick_mode.INVOKABLE, linear_interpolation : false};
 ```
 
+Previous : [Using two joysticks](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Using-two-joysticks)
+Next : [The skin struct](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-skin-struct)
