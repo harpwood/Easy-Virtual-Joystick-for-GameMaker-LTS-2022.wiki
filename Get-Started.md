@@ -42,7 +42,7 @@ To continue, let's create an object for the player and name it  `o_player`. We w
 
 ![](https://raw.githubusercontent.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/main/assets/s_player.png)
 
-You can find it in the assets folder of this repo, or just right click and select the "Save Image as..." option from the drop down menu. Once you have the image, import it into your project, and be sure to set the origin as "Middle Centre". After that, assign the sprite to the  `o_player` object. Then, follow these steps:
+You can find it in the assets folder of this repo, or just right click the sprite above and select the "Save Image as..." option from the drop down menu. Once you have the image, import it into your project, and be sure to set the origin as "Middle Centre". After that, assign the sprite to the  `o_player` object. Then, follow these steps:
 
 1. Put the `o_player` object into the room.
 
