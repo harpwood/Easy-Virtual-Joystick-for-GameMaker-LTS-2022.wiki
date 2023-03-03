@@ -195,3 +195,5 @@ Generally, using a SPRITE based skin is better for performance, but when decidin
 
 It's also worth noting that the script will automatically recognize  whether a skin struct is SPRITE or DRAW based by inspecting its  parameters. If the "sprite" parameter is found, it will be assumed to be a SPRITE based struct and any DRAW based parameters will be ignored.  Conversely, if a skin struct is recognized as DRAW based, any SPRITE  based parameters will be ignored. Any missing parameters will be  provided with default values, which may vary depending on whether strict evaluation is enabled or not. We'll discuss strict evaluation in more detail in the next section.
 
+Previous : [The configuration struct](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-configuration-struct)
+Next : [Structs Evaluation](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Structs-Evaluation)
