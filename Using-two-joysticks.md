@@ -62,3 +62,8 @@ last_angle = _angle;
 ```
 
 This is a good opportunity to test the implementation on a mobile device. Building and running the example project on a mobile device will allow you to test the multitouch functionality of the virtual  joysticks. If everything is working as expected, you should be able to move the  player in any direction by using the left joystick and rotate the player using the right joystick.
+
+Now is a good time to go beyond the basics!
+
+Previous : [The virtual_joystick constructor](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-virtual_joystick-constructor)
+Next : [The configuration struct](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-configuration-struct)
