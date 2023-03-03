@@ -8,4 +8,4 @@ Best of all, the Easy Virtual Joystick is accessible for both personal  and comm
 
 Please consult the [Prerequisites, Compatibility and Limitations](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Prerequisites,-Compatibility-and-Limitations) and make sure that they are not affecting your project.
 
-Next : [[Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
+Next : [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
