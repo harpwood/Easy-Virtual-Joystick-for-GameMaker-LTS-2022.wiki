@@ -31,3 +31,5 @@ vj_left = new virtual_joystick(,,, s_joystick_1080p);
 vj_left = new virtual_joystick(,,, "s_joystick_1080p");
 ```
 
+Previous : [The skin struct](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-skin-struct)
+Next : [The DEMO project](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-DEMO-project)
