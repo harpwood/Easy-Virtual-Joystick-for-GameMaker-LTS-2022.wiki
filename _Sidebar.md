@@ -14,4 +14,3 @@
 ## [Showcase your game](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Showcase-your-game)
 # Bonus content
 ## [Tutorial : How to integrate Easy Virtual Joystick with Pixelated Pope's TDMC 2.0](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Tutorial-:-How-to-integrate-Easy-Virtual-Joystick-with-Pixelated-Pope's-TDMC-2.0)
-## [https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Tutorial-:-How-to-integrate-Easy-Virtual-Joystick-with-Pixelated-Pope's-TDMC-2.0](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Tutorial-:-How-to-integrate-Easy-Virtual-Joystick-with-Pixelated-Pope's-TDMC-2.0)
