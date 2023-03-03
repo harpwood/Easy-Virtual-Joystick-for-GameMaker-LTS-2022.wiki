@@ -1,4 +1,4 @@
-By combining the power of the amazing [Top-Down Movement & Collision (TDMC 2.0)](https://pixelatedpope.itch.io/tdmc) extension by Pixelated Pope with Easy Virtual Joystick, you can take your mobile game to the next level. Follow this tutorial to seamlessly integrate the joystick with TDMC 2.0 and enhance your player's experience.
+By combining the power of the amazing [Top-Down Movement & Collision (TDMC 2.0)](https://pixelatedpope.itch.io/tdmc) extension by Pixelated Pope with [Easy Virtual Joystick](https://harpwood.itch.io/easy-virtual-joystick-for-gamemaker-lts-2022), you can take your mobile game to the next level. Follow this tutorial to seamlessly integrate the joystick with TDMC 2.0 and enhance your player's experience.
 
 Open the TDMC 2.0 example project in GameMaker. Create an object and name it `o_vj_controller`. Put this object into both rooms `rmTileDemo` and `rmObjectDemo`. Add the events Create, Step, Draw GUI and Clean up. Add this code to `o_vj_controller` : 
 ```gml
