@@ -1,1 +1,4 @@
 The **Easy Virtual Joystick** has a demo project that showcases most of its features. You can find it in the Easy Virtual Joystick package.  Additionally, the demo project is also available on itch.io, where you  can test it directly on your browser.  If you try the demo project in the browser via your mobile device, please note that **the HTML5 export of GameMaker does not support multitouch**, thus you will not be able to use the two joysticks simultaneously. This limitation is from GameMaker itself and there's nothing that can be done about it.
+
+Previous : [Structs Evaluation](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Structs-Evaluation)
+Next : [Showcase your game](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Showcase-your-game)
