@@ -5,10 +5,10 @@
 ## [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
 ## [The virtual_joystick constructor](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-virtual_joystick-constructor)
 ## [Using two joysticks](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Using-two-joysticks)
-#Beyond the Basics
+# Beyond the Basics
 ## [The configuration struct](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-configuration-struct)
 ## [The skin struct](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-skin-struct)
 ## [Structs Evaluation](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Structs-Evaluation)
-#Extras
+# Extras
 ## [The DEMO project](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-DEMO-project)
 ## [Showcase your game](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Showcase-your-game)
