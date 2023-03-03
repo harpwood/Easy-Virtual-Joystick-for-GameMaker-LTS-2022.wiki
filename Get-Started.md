@@ -95,3 +95,4 @@ Now, run the game again. You should be able to control the player with the virtu
 
 To continue with this example, we need to add a second joystick to the right side of the screen. But before we do that, let's take a closer look at the virtual_joystick script we've been using to move our player. Understanding this script will help us better implement our second joystick.
 
+[Previous : ](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Prerequisites,-Compatibility-and-Limitations) [Next : ](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/The-virtual_joystick-constructor)
