@@ -6,6 +6,8 @@ This joystick is also skinable, customizable, and flexible, providing developers
 
 Best of all, the Easy Virtual Joystick is accessible for both personal  and commercial games, making it an affordable and convenient option for developers.
 
+You can find the Easy Virtual Joystick in its [itch.io page](https://harpwood.itch.io/easy-virtual-joystick-for-gamemaker-lts-2022)]
+
 Please consult the [Prerequisites, Compatibility and Limitations](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Prerequisites,-Compatibility-and-Limitations) and make sure that they are not affecting your project.
 
 Next : [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
