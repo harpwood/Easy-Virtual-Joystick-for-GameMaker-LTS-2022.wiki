@@ -9,3 +9,6 @@ The **Easy Virtual Joystick** is designed primarily for mobile game development.
 #### Limitations
 
 Please note that **the HTML5 export of GameMaker does not support multitouch**. This limitation is from GameMaker itself and there's nothing that can be done about it.
+
+Previous : [Home of this Wiki](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki)
+Next : [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
