@@ -89,6 +89,7 @@ You can find it in the assets folder of this repo, or just right click the sprit
    last_angle = _angle;
    ```
 
+We used the virtual joystick's internal public variables speed and direction output values to control the player's movement. However, if you're using the joystick with other solutions or your own implementation, you may want to access the axis_h and axis_v variables instead. These variables provide the horizontal and vertical inputs in isolation for each axis, which can be useful in certain scenarios. This approach is especially useful for developers who want maximum control over their implementation.
    
 
 Now, run the game again. You should be able to control the player with the virtual joystick! 
