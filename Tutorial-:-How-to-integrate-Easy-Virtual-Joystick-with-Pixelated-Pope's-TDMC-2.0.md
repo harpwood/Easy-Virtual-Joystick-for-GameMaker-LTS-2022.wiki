@@ -17,7 +17,9 @@ delete vj_left;
 
 Run the project, you should see the virtual joystick in the bottom left area.
 Open the `objPlayer` object.
-Go to User Event 0 and find write on the top before any other line of code : 
+
+In the [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started) section, we used the virtual joystick's speed and direction output values to control the player's movement. However, if you're using the joystick with other solutions like TDMC or your own implementation, you may want to access the axis_h and axis_v variables instead. These variables provide the horizontal and vertical inputs in isolation for each axis, which can be useful in certain scenarios. 
+So, go to User Event 0 and write the following, on the top before any other line of code : 
 ```gml
 readVJ = function() {
 	with o_vj_controler
