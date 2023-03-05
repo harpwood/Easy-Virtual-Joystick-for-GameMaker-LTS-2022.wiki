@@ -19,10 +19,10 @@ The `virtual_joystick()` script serves as a [constructor](https://manual.yoyogam
 
 The virtual joystick provides four public variables that you can access through an instance of the joystick object:
 
-`speed` - The output speed of the joystick, which is either 0 or 1, or determined by the magnitude input of `axis_h` and `axis_v` if the `sensitivity` parameter in the configuration struct is enabled.
-`direction` - The determined direction based on the combination of the `axis_h` and `axis_v` inputs.
-`axis_h` - The magnitude of the isolated horizontal axis.
-`axis_v` - The magnitude of the isolated vertical axis.
+* `speed` - The output speed of the joystick, which is either 0 or 1, or determined by the magnitude input of `axis_h` and `axis_v` if the `sensitivity` parameter in the configuration struct is enabled.
+* `direction` - The determined direction based on the combination of the `axis_h` and `axis_v` inputs.
+* `axis_h` - The magnitude of the isolated horizontal axis.
+* `axis_v` - The magnitude of the isolated vertical axis.
 
 If your game has a top-down perspective, the speed and direction variables are usually sufficient for controlling the player's movement. However, if your game is a platformer or you want more control over your implementation, you can use the axis_h and axis_v variables to access the isolated horizontal and vertical inputs. This approach is particularly useful for developers who require maximum control over their game's mechanics.
 
