@@ -8,6 +8,14 @@ Best of all, the Easy Virtual Joystick is accessible for both personal  and comm
 
 You can find the Easy Virtual Joystick in its [itch.io page](https://harpwood.itch.io/easy-virtual-joystick-for-gamemaker-lts-2022)
 
-Please consult the [Prerequisites, Compatibility and Limitations](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Prerequisites,-Compatibility-and-Limitations) and make sure that they are not affecting your project.
+Please carefully review the following prerequisites, compatibility, and limitations before using the software:
+
+[Prerequisites, Compatibility and Limitations](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Prerequisites,-Compatibility-and-Limitations)
+
+In addition, please read the software license agreement carefully before using the software:
+
+[License Agreement](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/blob/main/LICENSE.md)
+
+By using the software, you agree to be bound by the terms and conditions of the license agreement.
 
 Next : [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
