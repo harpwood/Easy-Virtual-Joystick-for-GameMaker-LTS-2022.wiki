@@ -18,4 +18,8 @@ In addition, please read the software license agreement carefully before using t
 
 By using the software, you agree to be bound by the terms and conditions of the license agreement.
 
+In this wiki can find the online version of this documentation. Please note that the online version is updated first and foremost, so we recommend referring here for the latest information.
+
+If you have any questions or encounter any issues with the Easy Virtual  Joystick or the documentation, please feel free to reach out to me. You  can contact me on [Twitter](https://twitter.com/GeorgeHarpwood) or on [itch.io](https://harpwood.itch.io/easy-virtual-joystick-for-gamemaker-lts-2022) and I'll do my best to assist  you.
+
 Next : [Get Started](https://github.com/harpwood/Easy-Virtual-Joystick-for-GameMaker-LTS-2022/wiki/Get-Started)
